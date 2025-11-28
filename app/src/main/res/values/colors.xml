@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="handex_green">#2ECC71</color>
+    <color name="handex_green_dark">#1F9E58</color>
+    <color name="handex_blue">#2E86C1</color>
+    <color name="handex_navy">#0F1A24</color>
+    <color name="white">#FFFFFF</color>
+    <color name="gray_light">#EEEEEE</color>
+    <color name="black">#000000</color>
+    <color name="service_yellow">#F1C40F</color>
+    <color name="service_blue">#3498DB</color>
+    <color name="service_red">#E74C3C</color>
+    <color name="service_green">#2ECC71</color>
+    <color name="service_orange">#E67E22</color>
+    <color name="service_purple">#9B59B6</color>
+    <color name="service_turquoise">#1ABC9C</color>
+    <color name="service_dark_orange">#D35400</color>
+    <color name="service_light_green">#27AE60</color>
+    <color name="service_dark_red">#C0392B</color>
+    <color name="service_dark_green">#16A085</color>
+    <color name="service_light_red">#EC7063</color>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Handex</string>
+  <string name="email_hint">Email</string>
+  <string name="password_hint">Contraseña</string>
+  <string name="btn_login">Iniciar sesión</string>
+  <string name="title_favoritos">Servicios Favoritos</string>
+</resources>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Plantilla visual para cada recuadro de servicio en la cuadrícula.
+-->
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="120dp"
+    android:layout_margin="8dp"
+    android:background="@drawable/rounded_corner"
+    android:padding="16dp">
+
+    <!-- Nombre del Servicio (Centrado) -->
+    <TextView
+        android:id="@+id/tvName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:textColor="@android:color/white"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        tools:text="Servicio" />
+
+    <!--
+        Icono de Favorito (Estrella)
+        - Se posiciona en la esquina superior derecha.
+        - Por defecto, la estrella estará oculta (visibility="gone").
+        - El Adapter la hará visible si el servicio es favorito.
+    -->
+    <ImageView
+        android:id="@+id/ivFavoriteStar"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_gravity="top|end"
+        android:src="@drawable/ic_star"
+        android:visibility="gone"
+        tools:visibility="visible" />
+
+</FrameLayout>
